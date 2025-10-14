@@ -8,14 +8,14 @@ Built with **Tkinter**, **ttk**, **tkcalendar**, and **SQLite**.
 <figure>
   <img src="docs/screenshots/main-window.png"
        alt="Main window with Sign Up / Log In / Exit buttons"
-       width="800">
+       width="480">
   <figcaption><strong>Main window.</strong> Welcome screen with Sign Up / Log In / Exit.</figcaption>
 </figure>
 
 <figure>
   <img src="docs/screenshots/tasks-window.png"
        alt="Tasks table with inline editing and calendar popup"
-       width="800">
+       width="480">
   <figcaption><strong>Tasks window.</strong> Inline editing, ✓/✗ status toggle, and date picker.</figcaption>
 </figure>
 
